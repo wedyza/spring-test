@@ -1,0 +1,6 @@
+databaseChangeLog:
+  - logicalFilePath: db/changelog/db.changelog-master.yaml
+  - include:
+    - file: db/changelog/changeset/create-role-table.yaml
+  - include:
+    - file: db/changelog/changeset/create-employee-table.yaml
